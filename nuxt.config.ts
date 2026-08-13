@@ -30,6 +30,18 @@ export default defineNuxtConfig({
     }
   },
 
+  app: {
+    head: {
+      title: 'skulls.codes',
+      htmlAttrs: {
+        lang: 'en'
+      },
+      link: [
+        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+      ],
+    }
+  },
+
   hub: {
     kv: {
       driver: 'cloudflare-kv-binding',
