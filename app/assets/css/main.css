@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@source "../../../layers/";
+
+@theme {
+  --font-sans: "Poppins", sans;
+
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  --color-midnight-100: #c9c9e5;
+  --color-midnight-200: #9d9ccb;
+  --color-midnight-300: #7978b2;
+  --color-midnight-400: #5e5b98;
+  --color-midnight-500: #49447e;
+  --color-midnight-600: #383264;
+  --color-midnight-700: #2a234b;
+  --color-midnight-800: #1c1631;
+  --color-midnight-900: #0d0a17;
+
+  --color-eigengrau: '#16161D';
+
+  --shadow-flat: 0 0 0 2px rgba(0,0,0,.2),4px 4px 0 0 rgba(0,0,0,.2);
+  --shadow-flat-lg: 0 0 0 2px rgba(0,0,0,.2),6px 6px 0 0 rgba(0,0,0,.2);
+
+  --animate-wave: wave 2.5s ease-in-out 2;
+
+  @keyframes wave {
+    0% { transform: 'rotate(0.0deg)'; }
+    10% { transform: 'rotate(14.0deg)'; }
+    20% { transform: 'rotate(-8.0deg)'; }
+    30% { transform: 'rotate(14.0deg)'; }
+    40% { transform: 'rotate(-4.0deg)'; }
+    50% { transform: 'rotate(10.0deg)'; }
+    60% { transform: 'rotate(0.0deg)'; }
+    100% { transform: 'rotate(0.0deg)'; }
+  }
+
+  --animate-record: record 4s ease-in-out infinite;
+
+  @keyframes record {
+    from {
+      transform: rotateY(-10deg) rotateX(60deg) rotateZ(0deg);
+    }
+    to {
+      transform: rotateY(-10deg) rotateX(60deg) rotateZ(360deg);
+    }
+  }
+}
+
+html, body {
+  @apply min-h-screen;
+}
+
+body {
+  @apply bg-midnight-800 text-white;
+}
